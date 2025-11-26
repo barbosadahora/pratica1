@@ -6,6 +6,24 @@ echo.
 
 cd qfin-backend\qfin-backend
 
+
+### Opção 2: Comandos Manuais
+
+**Backend:**
+```bash
+cd qfin-backend/qfin-backend
+./mvnw.cmd clean install -DskipTests
+./mvnw.cmd spring-boot:run
+```
+
+**Frontend:**
+```bash
+cd qfin-frontend
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+npm install
+npm run dev
+```
+
 echo Verificando Java...
 java -version
 echo.
